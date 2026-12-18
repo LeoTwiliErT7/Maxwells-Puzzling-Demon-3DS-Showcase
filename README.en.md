@@ -1,11 +1,11 @@
 # Maxwell’s Puzzling Demon · New Nintendo 3DS
 
-**Unofficial port · In development · 4.0.12**　｜　[中文](README.md) · [Changelog](CHANGELOG.md) · [Feedback](https://github.com/LeoTwiliErT7/Maxwells-Puzzling-Demon-3DS-Showcase/issues)
+**Unofficial port · In development · 4.0.15**　｜　[中文](README.md) · [Changelog](CHANGELOG.md) · [Feedback](https://github.com/LeoTwiliErT7/Maxwells-Puzzling-Demon-3DS-Showcase/issues)
 
 > [!IMPORTANT]
 > **Independent learning project and progress showcase.** This project has no affiliation or partnership with muratsubo Games or Nintendo and does not speak for either company. This page implies no official authorization, endorsement or release announcement.
 >
-> **No public demo or download is available here.** 4.0.12 identifies an internal test build. To play the original and support its developer, visit [Steam](https://store.steampowered.com/app/2770160/Maxwells_puzzling_demon/).
+> **No public demo or download is available here.** 4.0.15 identifies an internal test build. To play the original and support its developer, visit [Steam](https://store.steampowered.com/app/2770160/Maxwells_puzzling_demon/).
 
 How do you push a hot block through a narrow passage? Sometimes you need to position a cold block first. Sometimes the next puzzle is inside the block itself.
 
@@ -13,17 +13,21 @@ This personal project brings the puzzles to the D-pad and dual screens of the Ne
 
 ## How far can you play?
 
-**Input replays on a computer have cleared 47 stages** and reached both world results. Tests start from a fresh save and also check progress after restarting.
+**Input replays on a computer have cleared 57 stages** and reached both world results. Tests start from a fresh save and also check progress after restarting.
 
 | Area | Verified in replay |
 | --- | --- |
 | Lobby and W0 | Enter worlds, return and resume |
 | W1 | Clear 1–20, unlock and clear A–G through normal play, then use shortcuts after restart |
-| W2 | Clear 1–20, including revisits after reaching the world result |
+| W2 | Clear 1–20, including revisits after reaching the world result. All ten extras A–J unlocked and cleared through the map. |
 
-Earlier builds ran on hardware. Version 4.0.12 still needs a New 3DS playthrough. Audio is currently absent.
+Earlier builds ran on hardware. Version 4.0.15 still needs a New 3DS playthrough. Audio is currently absent.
 
-**Up next** are the 10 extra stages and 3 Meta stages in W2, followed by W3.
+The plan is to finish numbered and lettered stages in W1–W9, then cover W0’s numbered and lettered stages, Meta stages, WA and WB in that order.
+
+In the W3 development build, desktop tests reached and cleared stages 1 and 2 from the lobby. Stages 3 and F have in-room solutions only. Their unlock routes still need testing.
+
+**Up next** are W3 map routes and shortcuts.
 
 ## Feedback
 

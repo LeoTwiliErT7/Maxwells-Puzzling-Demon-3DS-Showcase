@@ -2,6 +2,18 @@
 
 [中文](README.md) · [English](README.en.md)
 
+## 4.0.15 · W2 字母关 / W2 extra stages
+
+- 电脑端从新存档连续走通 W1、W2 共 57 关，包含 W2 的 A–J。重启后已检查快速入口。
+- 小地图优先完整居中显示。已测试字母关退出和返回位置。
+- W3 开发版已在电脑上从大厅进入并走通第 1、2 关。第 3 关和 F 关仅验证了关内解法，尚未验证完整解锁路线。
+
+### English
+
+- A fresh-save desktop replay cleared 57 stages across W1 and W2, including W2 A–J. Shortcuts were checked after restarting.
+- Small maps now fit on screen when possible. Tests checked return positions after leaving extra stages.
+- In the W3 development build, desktop tests reached and cleared stages 1 and 2 from the lobby. Stages 3 and F have in-room solutions only. Their unlock routes still need testing.
+
 ## 4.0.12 · 首次展示 / First progress report
 
 - 电脑端回放覆盖 W1 的 27 关和 W2 的 20 个数字关，验证两个世界的结算和返回流程。
