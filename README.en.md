@@ -25,7 +25,7 @@ Earlier builds ran on hardware. Version 4.0.15 still needs a New 3DS playthrough
 
 The plan is to finish numbered and lettered stages in W1–W9, then cover W0’s numbered and lettered stages, Meta stages, WA and WB in that order.
 
-In the W3 development build, desktop tests reached and cleared stages 1 and 2 from the lobby. Stages 3 and F have in-room solutions only. Their unlock routes still need testing.
+A desktop replay from the W3 map cleared stages 1, 2, 3 and 10. It exited stage 4 as planned and entered stage 12 through stage 11. A movement mismatch in stage 12 is under investigation. F has an in-room solution only.
 
 **Up next** are W3 map routes and shortcuts.
 
